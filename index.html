@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Welcome Screen -->
+        <div class="screen welcome-screen active">
+            <h1>🎯 Quiz Master</h1>
+            <p class="subtitle">Test Your Knowledge!</p>
+            <button id="startBtn" class="btn btn-primary">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div class="screen quiz-screen">
+            <div class="quiz-header">
+                <div class="progress">
+                    <span id="currentQuestion">1</span> / <span id="totalQuestions">10</span>
+                </div>
+                <div class="timer">
+                    <span id="timeLeft">30</span>s
+                </div>
+            </div>
+
+            <div class="question-container">
+                <h2 id="questionText">Question goes here</h2>
+                <div class="options" id="optionsContainer">
+                    <!-- Options will be added by JavaScript -->
+                </div>
+            </div>
+
+            <div class="quiz-footer">
+                <button id="prevBtn" class="btn btn-secondary" disabled>← Previous</button>
+                <button id="nextBtn" class="btn btn-secondary">Next →</button>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div class="screen result-screen">
+            <div class="result-content">
+                <h1 id="resultTitle">Quiz Completed! 🎉</h1>
+                <div class="score-box">
+                    <p class="score-label">Your Score</p>
+                    <p class="score-value"><span id="finalScore">0</span> / <span id="maxScore">100</span></p>
+                </div>
+                <p class="score-percentage" id="scorePercentage">0%</p>
+                <p class="score-message" id="scoreMessage">Great job!</p>
+                <button id="restartBtn" class="btn btn-primary">Take Quiz Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
